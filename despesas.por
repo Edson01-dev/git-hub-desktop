@@ -13,6 +13,7 @@ programa
             escreva("Informe uma despesa:\n")
             leia(despesa)
 
+            // ONFEWHGFIUAUVGUSJFR
             totalDespesas = totalDespesas + despesa
 
             escreva("Quer adicionar outra despesa? (S/N)\n")
